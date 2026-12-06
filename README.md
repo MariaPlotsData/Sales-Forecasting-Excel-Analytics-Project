@@ -16,7 +16,7 @@ The goal of this module was straightforward: take a raw sales forecast table for
 
 ## 📈 Summary of Findings (From the Completed Worksheet)
 
-<img width="4961" height="3508" alt="Excel Sales Analysis_Preview" src="https://github.com/user-attachments/assets/6b672c92-2b5a-4fff-90f3-4fe48a8bce63" />
+<img width="4722" height="2230" alt="Excel Sales Analysis_Preview" src="https://github.com/user-attachments/assets/abac3b86-d5c1-4c41-af5d-d2a84ce52e28" />
 
 📥 **Download Native Excel Workbook:** [HLP_Manufacturing_2025_Sales_Forecast.xlsx](./HLP_Manufacturing_2025_Sales_Forecast.xlsx)
 
