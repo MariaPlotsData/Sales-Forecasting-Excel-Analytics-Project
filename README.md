@@ -16,6 +16,9 @@ The goal of this module was straightforward: take a raw sales forecast table for
 
 ## 📈 Summary of Findings (From the Completed Worksheet)
 
+![Excel Sales Forecast Summary Preview](excel-summary-preview.png)
+📥 **Download Native Excel Workbook:** [HLP_Manufacturing_2025_Sales_Forecast.xlsx](./HLP_Manufacturing_2025_Sales_Forecast.xlsx)
+
 After populating the missing columns and summary tables, the 2025 pipeline breaks down as follows:
 
 | Metric | Result | Notes from the Data |
